@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Weather Dashboard</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box animate__animated animate__fadeInDown">
+            <div class="input-wrapper">
+                <i class='bx bx-search search-icon'></i>
+                <input type="text" id="cityInput" placeholder="Enter city name..." autocomplete="off">
+            </div>
+            <button id="searchBtn">
+                Search <i class='bx bx-right-arrow-alt'></i>
+            </button>
+        </div>
+
+        <div class="main-card animate__animated animate__fadeIn">
+            <div class="main-header">
+                <h1 id="cityName">Weather Dashboard</h1>
+                <p id="dateTime">Ready to search</p>
+            </div>
+            <div class="main-body">
+                <img id="weatherIcon" class="weather-icon-float" src="https://openweathermap.org/img/wn/01d@4x.png" alt="weather-icon">
+                <div class="temp-box">
+                    <h2 id="temp">--°C</h2>
+                    <p id="description">Enter a city to see weather</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sub-card-grid">
+            <div class="sub-card highlight">
+                <i class='bx bx-cloud-light-rain'></i>
+                <span>Status</span>
+                <h3 id="status">---</h3>
+            </div>
+            <div class="sub-card highlight">
+                <i class='bx bx-water'></i>
+                <span>Rain (1h)</span>
+                <h3 id="rain">0 mm</h3>
+            </div>
+            <div class="sub-card">
+                <i class='bx bxs-thermometer'></i>
+                <span>Feels Like</span>
+                <h3 id="feelsLike">--°C</h3>
+            </div>
+            <div class="sub-card">
+                <i class='bx bx-droplet'></i>
+                <span>Humidity</span>
+                <h3 id="humidity">--%</h3>
+            </div>
+            <div class="sub-card">
+                <i class='bx bx-wind'></i>
+                <span>Wind</span>
+                <h3 id="wind">-- km/h</h3>
+            </div>
+            <div class="sub-card">
+                <i class='bx bx-tachometer'></i>
+                <span>Pressure</span>
+                <h3 id="pressure">-- hPa</h3>
+            </div>
+            <div class="sub-card">
+                <i class='bx bx-low-vision'></i>
+                <span>Visibility</span>
+                <h3 id="visibility">-- km</h3>
+            </div>
+            <div class="sub-card">
+                <i class='bx bx-cloud'></i>
+                <span>Clouds</span>
+                <h3 id="clouds">--%</h3>
+            </div>
+            <div class="sub-card">
+                <i class='bx bx-sun'></i>
+                <span>Sunrise</span>
+                <h3 id="sunrise">--:--</h3>
+            </div>
+            <div class="sub-card">
+                <i class='bx bx-moon'></i>
+                <span>Sunset</span>
+                <h3 id="sunset">--:--</h3>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
